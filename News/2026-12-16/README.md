@@ -22,117 +22,117 @@ Fresh crypto and mining highlights, distilled for a quick read — no digging re
 
 ## Crew Shoutout
 
-Today’s spotlight: **Braiins** — go show some love and steal a new line.
+Today’s spotlight: **2Miners** — go show some love and steal a new line.
 
 ## Quick Fix
 
-Log firmware versions across rigs — drift causes inconsistent performance and uptime.
+Enable 2FA on exchanges and wallets — it’s the cheapest security win you’ll ever buy.
 
 ## Market Mood
 
-**Calm market, sharp eyes.**
+**Patch early, sleep later.**
 
 ## Miner’s Pick
 
-### Crypto insurers could scrutinize post-quantum plans at next renewals
+### Drift Foundation says recovery efforts will continue despite Velocity closure
 _Source: Cointelegraph · 2026-12-16_
 
-**Why it’s worth your time:** The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.
+**Why it’s worth your time:** Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.
 
-_Read more:_ https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+_Read more:_ https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 
 ## Fast Facts
 
-- Total items scanned: 59
-- Top Stories: 6 · Mining: 4 · Videos: 0
-- This Week’s Trend keywords: magazine, could, strategy, first, stock
+- Total items scanned: 63
+- Top Stories: 6 · Mining: 3 · Videos: 0
+- This Week’s Trend keywords: magazine, first, could, billion, stock
 
 ## This Week’s Trend
 
-Across sources, the most repeated topics are **magazine, could, strategy, first, stock**.
+Across sources, the most repeated topics are **magazine, first, could, billion, stock**.
 
 ## Top Stories
 
-### Crypto insurers could scrutinize post-quantum plans at next renewals
+### Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC
+_Source: Bitcoin Magazine · 2026-12-16_
+
+**Mini‑article:** Bitcoin Magazine Senate Democrats Elect Crypto Critic Sherrod Brown to Chair Agriculture Committee, Which Oversees the CFTC Senate Democrats chose Sherrod Brown to lead the Agriculture Committee on Wednesday, handing the gavel over the CFTC to a former Banking chair whom crypto PACs spent about $64 million against in 2026. This post Senate Democrats...
+
+_Read more:_ https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown
+
+### Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave
+_Source: Bitcoin Magazine · 2026-12-16_
+
+**Mini‑article:** Bitcoin Magazine Justice Department Emergency Alert System Hit in AI-Powered Cyberattack Wave Hackers using AI-powered tools targeted the Justice Department’s emergency alert system for employees as part of a wave of attacks on government servers, and the department said it is assessing the impact of the Microsoft flaw the hackers exploited. This post...
+
+_Read more:_ https://bitcoinmagazine.com/news/justice-department-emergency-alert-system
+
+### Trump Family’s Crypto Fortune Down Nearly $4 Billion in 2026: CNBC
+_Source: Bitcoin.com News · 2026-12-16_
+
+**Mini‑article:** The Trump family’s crypto holdings have shed nearly $4 billion in 2026 as WLFI plunges, borrowing costs climb, and bitcoin transfers draw scrutiny.
+
+_Read more:_ https://news.bitcoin.com/crypto-news/trump-familys-crypto-fortune-down-nearly-4-billion-2026-cnbc/
+
+### Gemini seeks $50M debt raise, flags potential Bitcoin sales
 _Source: Cointelegraph · 2026-12-16_
 
-**Mini‑article:** The crypto industry’s push toward quantum resistance could also be shaped by what Relm’s CEO calls the “invisible hand of progress” — the availability of insurance coverage.
+**Mini‑article:** The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.
 
-_Read more:_ https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+_Read more:_ https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 
-### Bitcoin Security Scare Calls for Two-Step Upgrade, Samson Mow Says
-_Source: Bitcoin.com News · 2026-12-16_
-
-**Mini‑article:** Concerns about Bitcoin's cryptography have led JAN3 CEO Samson Mow to call for a two-step upgrade to the network's transaction signatures.
-
-_Read more:_ https://news.bitcoin.com/security/bitcoin-security-scare-calls-for-two-step-upgrade-samson-mow-says/
-
-### Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue
-_Source: Bitcoin.com News · 2026-12-16_
-
-**Mini‑article:** Bitcoin has lost most of its December rebound, but Bitrue expects the latest decline to stop above the crash low. A daily close below $40,000 would rule out the double bottom it sees forming.
-
-_Read more:_ https://news.bitcoin.com/market-updates/bitcoin-retests-its-crash-low-with-40k-key-to-a-double-bottom-bitrue/
-
-### Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks
+### For the first time in three years, bitcoin is falling harder than other coins
 _Source: CoinDesk · 2026-12-16_
 
 **Mini‑article:** No summary available in the feed.
 
-_Read more:_ https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks
+_Read more:_ https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins
 
-### Which Blockchains Are Quantum-Ready: Grayscale Shows What’s Live
+### Strategy Shifts $1.18B in Bitcoin as $23.47B Moves Across 100 Blocks
 _Source: Bitcoin.com News · 2026-12-16_
 
-**Mini‑article:** Grayscale's 25-entry chart maps crypto's quantum defenses, from Bitcoin's wallet proposals to protections some users can already turn on.
+**Mini‑article:** Strategy moves 26,967 BTC in an apparent security-driven custody reshuffle as Bitcoin records $23.47 billion in gross onchain activity.
 
-_Read more:_ https://news.bitcoin.com/featured/which-blockchains-are-quantum-ready-grayscale-shows-whats-live/
-
-### Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says
-_Source: Cointelegraph · 2026-12-16_
-
-**Mini‑article:** Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.
-
-_Read more:_ https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+_Read more:_ https://news.bitcoin.com/featured/strategy-shifts-1-18b-bitcoin-23-47b-moves-across-100-blocks/
 
 ## Market Pulse
 
-### SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter
-_Source: Bitcoin.com News · 2026-12-15_
+### Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out
+_Source: Bitcoin.com News · 2026-12-16_
 
-**Mini‑article:** A landmark SEC staff no-action letter to WisdomTree could pave the way for the $16 trillion U.S. ETF industry to issue fund shares directly on blockchain networks.
+**Mini‑article:** Bitcoin fell over 5% between 6 p.m. EST Tuesday and 6 p.m.
 
-_Read more:_ https://news.bitcoin.com/regulation-and-legal/sec-staff-opens-door-16t-etf-market-moving-onchain-wisdomtree-letter/
+_Read more:_ https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out/
 
-### Aave proposal seeks to scale back token borrowing as risks outweigh revenue
-_Source: Cointelegraph · 2026-12-15_
+### $2.1B in Bitcoin Leaves Exchanges in Biggest Weekly Exodus in a Year
+_Source: Bitcoin.com News · 2026-12-16_
 
-**Mini‑article:** Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.
+**Mini‑article:** Bitcoin exchanges recorded their largest seven-day net outflows in a year, with 46,601 BTC withdrawn between December 9 and 15. The surge comes as futures open interest falls to a yearly low, raising questions about whether declining selling pressure can support a sustained crypto market recovery.
 
-_Read more:_ https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+_Read more:_ https://news.bitcoin.com/market-updates/2-1b-in-bitcoin-leaves-exchanges-in-biggest-weekly-exodus-in-a-year/
 
-### WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization
-_Source: CoinDesk · 2026-12-15_
+### Turkey makes first known arrests over promotion of crypto prediction markets
+_Source: CoinDesk · 2026-12-16_
 
 **Mini‑article:** No summary available in the feed.
 
-_Read more:_ https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization
+_Read more:_ https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets
 
-### Euroclear, French central bank launch tokenized debt in $322B market
-_Source: Cointelegraph · 2026-12-15_
+### Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says
+_Source: Cointelegraph · 2026-12-16_
 
-**Mini‑article:** France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.
+**Mini‑article:** Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.
 
-_Read more:_ https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+_Read more:_ https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 
 ## Mining & Hardware
 
-### Iran’s Parliament Approves Seizure of Illegally Mined Cryptocurrency
-_Source: Bitcoin.com News · 2026-12-16_
+### Drift Foundation says recovery efforts will continue despite Velocity closure
+_Source: Cointelegraph · 2026-12-16_
 
-**Mini‑article:** The Iranian parliament has passed a measure allowing the state to confiscate cryptocurrencies mined using public electricity, closing a legal gap regarding illicit mining proceeds.
+**Mini‑article:** Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.
 
-_Read more:_ https://news.bitcoin.com/mining/irans-parliament-approves-seizure-illegally-mined-cryptocurrency/
+_Read more:_ https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
 
 ### Euroclear, French central bank launch tokenized debt in $322B market
 _Source: Cointelegraph · 2026-12-15_
@@ -147,13 +147,6 @@ _Source: Cointelegraph · 2026-12-15_
 **Mini‑article:** The company’s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading.
 
 _Read more:_ https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-
-### Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report
-_Source: Bitcoin Magazine · 2026-12-14_
-
-**Mini‑article:** Bitcoin Magazine Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report Trump Media shareholders approved a merger with fusion company TAE on Monday, the New York Times reported, as bitcoin backs its $450 million in loans and coins moved to Binance. This post Trump Media (DJT) Shareholders Approve Fusion Merger With TAE: Report first...
-
-_Read more:_ https://bitcoinmagazine.com/news/trump-media-djt-shareholders-approve
 
 ---
 
